@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.3.1] - 2026-11-30
+
+### Fixed
+- Site tab: the **Open CER Admin** button sits on its own line under the ERLs title instead of crowding it.
+
 ## [0.3.0] - 2026-11-20
 
 ### Added
